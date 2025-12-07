@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "inventory-mcp": {
+      "command": "C:\\Users\\aditi\\Anaconda3\\python.exe",
+      "args": [
+        "C:\\Users\\aditi\\Downloads\\inventory-mcp-server-master\\inventory-mcp-server.py"
+      ],
+      "env": {
+        "SUPABASE_DB_PASSWORD": "root"
+      }
+    }
+  }
+}
+
